@@ -13,3 +13,4 @@ venv/
 env/
 .venv/
 .env
+lan_ai_system.db
